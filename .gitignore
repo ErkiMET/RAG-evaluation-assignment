@@ -32,3 +32,6 @@ results/
 
 # lecture slides
 *.pdf
+
+# example RAG code from the course
+RAG-example-code/
