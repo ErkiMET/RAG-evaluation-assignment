@@ -63,9 +63,11 @@ Use `collect --dry-run` to see how many requests a stage will send before it run
 | `results/summary.md` | the report: tables and findings |
 | `results/` | CSVs, figures, per-question judge scores (`eval_*.jsonl`) |
 | `results/system/` | raw system test results |
-| `data/testset.jsonl` | the test set |
+| `data/testset.csv`, `data/testset.jsonl` | the final, filtered test set (question, type, reference answer where applicable, source paper) |
+| `data/testset_dropped.jsonl`, `data/review_drops.yaml` | questions removed by the quality gate, with reasons |
 | `data/responses.jsonl` | the endpoint's answers, retrieved chunks, latency |
-| `data/raw/` | raw endpoint responses |
+| `data/raw/testset_chat.jsonl`, `data/raw/testset_context.jsonl` | raw endpoint responses for the test set (chat and context routes) |
+| `data/raw/` | all other raw endpoint responses (probes, coverage, stability, cold start, spike) |
 | `cache/` | endpoint and judge caches (keep them) |
 
 ## Tests
