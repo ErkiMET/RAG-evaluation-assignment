@@ -1,0 +1,21 @@
+# Manual review of generated questions (task 5.4): id -> reason. Applied by `build-testset` after the
+# automatic quality gate; excluded questions are logged in testset_dropped.jsonl ("review: <reason>") and
+# replaced by the next accepted question of the same type (seeded).
+gen-001: author/affiliation trivia from the title block, not paper content
+gen-002: author contribution trivia from the title block, not paper content
+gen-005: asks for a bibliographic link, not paper content
+gen-008: refers to "the described research" without naming it; ambiguous across 183 papers
+gen-011: author/affiliation trivia
+gen-012: citation lookup, not paper content
+gen-013: author/affiliation trivia
+gen-016: citation lookup, not paper content
+gen-017: author list trivia
+gen-021: author trivia
+gen-024: keyword string naming a paper that is only cited, not in the collection
+gen-035: condition labels (S1/S4) without naming the paper; ambiguous
+gen-046: '"the provided evaluation data" without naming the paper; ambiguous'
+gen-050: '"the Experimental Design research stage" without naming the paper; ambiguous'
+gen-052: '"the described experiments" without naming the paper; ambiguous'
+gen-074: fourth near-duplicate question about SciToolAgent performance
+gen-076: near-duplicate of gen-073/075 (SciToolAgent performance)
+gen-077: near-duplicate of gen-073/075 (SciToolAgent performance)

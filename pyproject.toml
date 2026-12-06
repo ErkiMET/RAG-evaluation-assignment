@@ -1,0 +1,12 @@
+[project]
+name = "le-eval"
+version = "0.1.0"
+description = "Black-box evaluation of the LiteratureExplorer RAG endpoint with Ragas"
+requires-python = ">=3.12"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

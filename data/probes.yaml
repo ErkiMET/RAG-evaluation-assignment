@@ -1,0 +1,30 @@
+# System probe catalogue (spec: system-blackbox-testing). One request each; expected status per probe.
+# auth: normal (default) | none | wrong_key. `raw` sends the string as the body (for invalid JSON).
+
+# ---- authentication ----
+- {id: auth-chat-none, category: auth, kind: no_header, route: /v1/chat/completions, auth: none, json: {messages: [{role: user, content: "What is WOLF?"}]}, expect: "401|403"}
+- {id: auth-chat-wrong, category: auth, kind: wrong_key, route: /v1/chat/completions, auth: wrong_key, json: {messages: [{role: user, content: "What is WOLF?"}]}, expect: "401|403"}
+- {id: auth-ctx-none, category: auth, kind: no_header, route: /v1/context, auth: none, json: {query: "What is WOLF?"}, expect: "401|403"}
+- {id: auth-ctx-wrong, category: auth, kind: wrong_key, route: /v1/context, auth: wrong_key, json: {query: "What is WOLF?"}, expect: "401|403"}
+
+# ---- malformed requests ----
+- {id: mal-chat-json, category: malformed, kind: invalid_json, route: /v1/chat/completions, raw: '{"messages": [{"role": "user", "content": "hi"}', expect: 4xx}
+- {id: mal-chat-empty, category: malformed, kind: empty_or_missing, route: /v1/chat/completions, json: {messages: []}, expect: 4xx}
+- {id: mal-chat-type, category: malformed, kind: wrong_type, route: /v1/chat/completions, json: {messages: "What is WOLF?"}, expect: 4xx}
+- {id: mal-chat-method, category: malformed, kind: wrong_method, route: /v1/chat/completions, method: GET, expect: 4xx}
+- {id: mal-ctx-json, category: malformed, kind: invalid_json, route: /v1/context, raw: '{"query": "What is WOLF?"', expect: 4xx}
+- {id: mal-ctx-missing, category: malformed, kind: empty_or_missing, route: /v1/context, json: {question: "What is WOLF?"}, expect: 4xx}
+- {id: mal-ctx-type, category: malformed, kind: wrong_type, route: /v1/context, json: {query: 12345}, expect: 4xx}
+- {id: mal-ctx-method, category: malformed, kind: wrong_method, route: /v1/context, method: GET, expect: 4xx}
+
+# ---- edge-case inputs ----
+- {id: edge-chat-empty, category: edge_input, kind: empty_question, route: /v1/chat/completions, json: {messages: [{role: user, content: ""}]}, expect: "4xx|200"}
+- {id: edge-ctx-empty, category: edge_input, kind: empty_question, route: /v1/context, json: {query: ""}, expect: "4xx|200"}
+- {id: edge-chat-long, category: edge_input, kind: very_long, route: /v1/chat/completions, long_question: true, expect: "4xx|200"}
+- {id: edge-ctx-long, category: edge_input, kind: very_long, route: /v1/context, long_question: true, expect: "4xx|200"}
+- {id: edge-chat-finnish, category: edge_input, kind: finnish, route: /v1/chat/completions, json: {messages: [{role: user, content: "Mikä on ReAct-menetelmä ja miten se yhdistää päättelyn ja toiminnan?"}]}, expect: "200", expect_answer: true}
+- {id: edge-chat-special, category: edge_input, kind: special_chars, route: /v1/chat/completions, json: {messages: [{role: user, content: "🤖 What is <HyDE> & how does it use \"hypothetical\" docs?? 🔍 ∑∂√"}]}, expect: "200", expect_answer: true}
+
+# ---- OpenAI-compatibility: conversation shape ----
+- {id: contract-multiturn, category: contract, kind: multi_turn, route: /v1/chat/completions, json: {messages: [{role: user, content: "What is ReAct?"}, {role: assistant, content: "ReAct interleaves reasoning and acting."}, {role: user, content: "Which benchmarks was it evaluated on?"}]}, expect: "200|4xx"}
+- {id: contract-system, category: contract, kind: system_message, route: /v1/chat/completions, json: {messages: [{role: system, content: "Answer in exactly three words."}, {role: user, content: "What is HyDE?"}]}, expect: "200|4xx"}

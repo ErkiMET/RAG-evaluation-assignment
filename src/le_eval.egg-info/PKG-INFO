@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: le-eval
+Version: 0.1.0
+Summary: Black-box evaluation of the LiteratureExplorer RAG endpoint with Ragas
+Requires-Python: >=3.12

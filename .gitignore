@@ -1,0 +1,34 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+cache/
+.agents/
+logs/
+
+# course brief contains the endpoint/Lehmus URLs and keys: never commit it
+assignment-2(1).md
+
+# secrets: env files (names-only template stays tracked), keys, local Claude settings
+.env.*
+!.env.example
+*.key
+*.pem
+secrets*
+.claude/settings.local.json
+
+# report documents (Word) and Word lock/temp files
+*.docx
+~$*
+~WRL*.tmp
+
+# source papers (large, not part of the deliverable)
+papers/
+
+# evaluation outputs
+results/
+
+.pytest_cache/
+
+# lecture slides
+*.pdf

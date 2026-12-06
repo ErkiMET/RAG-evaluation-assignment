@@ -1,0 +1,184 @@
+number,cluster,title
+1,foundations_prompting_hci,Attention Is All You Need
+2,multiagent_simulation,More Agents Is All You Need
+3,foundations_prompting_hci,Can AI Expand the Human Mind
+4,agent_architectures,The Real Barrier to LLM Agent Usability is Agentic ROI
+5,evaluation_benchmarks,AI Agents That Matter
+6,foundations_prompting_hci,Prompt engineering as a new 21st century skill
+7,foundations_prompting_hci,A Systematic Analysis of the Impact of Persona Steering on LLM Capabilities
+8,agent_architectures,A Survey on Large Language Model based Autonomous Agents
+9,foundations_prompting_hci,A qualitative shift in AI capabilities
+10,evaluation_benchmarks,Measuring AI agent autonomy in practice
+11,agent_architectures,"Toward Efficient Agents Memory, Tool learning, and Planning"
+12,safety_ethics,A warning about ‘model welfare’
+13,foundations_prompting_hci,The Value of Prompting Skills
+14,agent_architectures,Kimi K2.5 Visual Agentic Intelligence
+15,agent_architectures,"Agentic AI A Comprehensive Survey of Architectures, Applications, and Future Directions"
+16,foundations_prompting_hci,A Systematic Survey of Prompt Engineering in Large Language Models Techniques and Applications
+17,agent_architectures,ReAct Synergizing Reasoning and Acting in Language Models
+18,foundations_prompting_hci,What Should We Engineer in Prompts
+19,agent_architectures,On the Brittle Foundations of ReAct Prompting for Agentic Large Language Models
+20,foundations_prompting_hci,When combinations of humans and AI are useful A systematic review and meta-analysis
+21,foundations_prompting_hci,Guidelines for Human-AI Interaction
+22,foundations_prompting_hci,"Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design"
+23,foundations_prompting_hci,A model for types and levels of human interaction with automation
+24,foundations_prompting_hci,The Metacognitive Demands and Opportunities of Generative AI
+25,foundations_prompting_hci,Towards Mutual Theory of Mind in Human-AI Interaction
+26,foundations_prompting_hci,Artificial intelligence and the future of work_ Human-AI symbiosis in organizational decision making
+27,foundations_prompting_hci,On the Theoretical Limitations of Embedding-Based Retrieval
+28,foundations_prompting_hci,Precise Zero-Shot Dense Retrieval without Relevance Labels
+29,foundations_prompting_hci,Sufficient Context
+30,foundations_prompting_hci,Language Models Do Not Embed Numbers Continuously
+31,agent_architectures,R-WoM Retrieval-augmented World Model For Computer-use Agents
+32,agent_architectures,"The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling A Survey"
+33,agent_architectures,A practical guide to building agents
+34,agent_architectures,Building effective agents
+35,agent_architectures,Agent Design Patterns for Assistance Systems in various Domains
+36,agent_architectures,Plan-and-Act Improving Planning of Agents for Long-Horizon Tasks
+37,agent_architectures,ReAct Synergizing Reasoning and Acting in Language Models
+38,agent_architectures,Reflexion Language Agents with Verbal Reinforcement Learning
+39,foundations_prompting_hci,Precise Zero-Shot Dense Retrieval without Relevance Labels
+40,agent_architectures,RAAS LLM Agentic System Architecture Search with GRPO
+41,agent_architectures,ReWOO Decoupling Reasoning from Observations for Efficient Augmented Language Models
+42,agent_architectures,Self-Compacting Language Model Agents
+43,agent_architectures,Agent Harness for Large Language Model Agents
+44,agent_architectures,Meta-Harness End-to-End Optimization of Model Harnesses
+45,agent_architectures,Agentless
+46,agent_architectures,Automated Design of Agentic Systems
+47,safety_ethics,AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement
+48,science_research_agents,CliffSearch Structured Agentic Co-Evolution over Theory and Code for Scientific Algorithm Discovery
+49,agent_architectures,AgentSquare Automatic LLM Agent Search in Modular Design Space
+50,multiagent_simulation,ABSTRAL Automatic Design of Multi-Agent Systems Through Iterative Refinement and Topology Optimization
+51,agent_architectures,Agentic Context Engineering Evolving Contexts for Self-Improving Language Models
+52,agent_architectures,Creating General User Models from Computer Use
+53,agent_architectures,Experience-Driven Exploration for Efficient API-Free AI Agents
+54,agent_architectures,Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds
+55,foundations_prompting_hci,Leveraging HyDE and RAG in Gemma LLM Framework for Enlightened Deep Learning Chatbots
+56,agent_architectures,ReasoningBank Scaling Agent Self-Evolving with Reasoning Memory
+57,agent_architectures,HERMES Towards Efficient and Verifiable Mathematical Reasoning in LLMs
+58,agent_architectures,Agent Harness for Large Language Model Agents
+59,agent_architectures,Learning from Online Videos at Inference Time for Computer-Use Agents
+60,agent_architectures,Division-of-Thoughts Harnessing Hybrid Language Model Synergy for Efficient On-Device Agents
+61,multiagent_simulation,Stop Wasting Your Tokens Towards Efficient Runtime Multi-Agent Systems
+62,multiagent_simulation,Why Do Multi-Agent LLM Systems Fail
+63,multiagent_simulation,Towards a Science of Scaling Agent Systems
+64,multiagent_simulation,AutoGen Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework
+65,agent_architectures,DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines
+66,agent_architectures,OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning
+67,multiagent_simulation,Intent-Driven Network Management with Multi-Agent LLMs
+68,multiagent_simulation,Generative Agents Interactive Simulacra of Human Behavior
+69,multiagent_simulation,Are LLM Agents Behaviorally Coherent Latent Profiles for Social Simulation
+70,multiagent_simulation,LLM Social Simulations Are a Promising Research Method
+71,safety_ethics,LLM Agents can Autonomously Hack Websites
+72,multiagent_simulation,AgentSociety 2 An Integrated Research Environment for Executable Social Science
+73,multiagent_simulation,ChatDev Communicative Agents for Software Development
+74,multiagent_simulation,Multi-Agent Collaboration via Evolving Orchestration
+75,multiagent_simulation,Simulating Eating Disorder Patients with LLMs Evaluating Psychological Persona Stability in Multi-Turn Conversations
+76,multiagent_simulation,Simulating Teams with LLM Agents Interactive 2D Environments for Studying Human-AI Dynamics
+77,multiagent_simulation,Agent Hospital A Simulacrum of Hospital with Evolvable Medical Agents
+78,multiagent_simulation,Whose Personae
+79,multiagent_simulation,Modeling Earth-Scale Human-Like Societies with One Billion Agents
+80,multiagent_simulation,MatrAIx Simulating the World with 8.3 Billion Persona Agents
+81,multiagent_simulation,Deliberate Lab A Platform for Real-Time Human-AI Social Experiments
+82,agent_architectures,The Anatomy of a Personal Health Agent
+83,agent_architectures,Towards autonomous medical artificial intelligence agents
+84,science_research_agents,The AI Scientist-v2 Workshop-Level Automated Scientific Discovery via Agentic Tree Search
+85,science_research_agents,DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively
+86,science_research_agents,RhinoInsight Improving Deep Research throughControl Mechanisms for Model Behavior and Context
+87,science_research_agents,What Does It Take to Be a Good AI Research Agent Studying the Role of Ideation Diversity
+88,science_research_agents,Towards Execution-Grounded Automated AI Research
+89,science_research_agents,SwarmResearch Orchestrating Coding Agents for Open-Ended Discovery
+90,science_research_agents,Recursive self-improvement of AI research agents
+91,science_research_agents,"ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog"
+92,science_research_agents,Reimagining research papers as interactive and reliable AI agents
+93,science_research_agents,Can AI agents conduct open-ended AI research Early evidence from two case studies
+94,science_research_agents,"ScienceFlow A long-horizon agent for ML research, scientific discovery and beyond"
+95,science_research_agents,What Happens During Autonomous Deep Research After the User Steps Away
+96,science_research_agents,SlideGen Collaborative Multimodal Agents for Scientific Slide Generation
+97,science_research_agents,Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration
+98,science_research_agents,PaperBanana Automating Academic Illustration for AI Scientists
+99,science_research_agents,Democratizing AI scientists using ToolUniverse
+100,science_research_agents,OmniScientist An Omni-Modal Omni-Discipline AI Scientist
+101,science_research_agents,SciToolAgent A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration
+102,agent_architectures,A Survey of Vibe Coding with Large Language Models
+103,agent_architectures,Answering Developer Questions with Annotated Agent-Discovered Program Traces
+104,agent_architectures,A Survey of Data Agents Emerging Paradigm or Overstated Hype
+105,science_research_agents,Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery
+106,science_research_agents,SCP Accelerating Discovery with a Global Web of Autonomous Scientific Agents
+107,science_research_agents,LLM Agents as Social Scientists A Human–AI Collaborative Platform for Social Science Automation
+108,science_research_agents,IdeaScientist Orchestrating Agents for Grounded Scientific Ideation
+109,science_research_agents,"PARNESS A Paper Harness for End-to-End Automated Scientific Research with Dynamic Workflows, Full-Text Indexing, and Cro"
+110,agent_architectures,AgenticData An Agentic Data Analytics System for Heterogeneous Data
+111,agent_architectures,Apodex 1.1 Scaling Agentic Intelligence for Complex Work
+112,science_research_agents,Bilevel Autoresearch Meta-Autoresearching Itself
+113,science_research_agents,Why LLMs Aren't Scientists Yet Lessons from Four Autonomous Research Attempts
+114,multiagent_simulation,EduAgentQG A Multi-Agent Workflow Framework for Personalized Question Generation
+115,multiagent_simulation,Can AI Prompt Humans Multimodal Agents Prompt Players’ Game Actions and Show Consequences to Raise Sustainability Awaren
+116,multiagent_simulation,LARP Language-Agent Role Play for Open-World Games
+117,multiagent_simulation,Can Large Language Models Serve as Data Analysts A Multi-Agent Assisted Approach for Qualitative Data Analysis
+118,safety_ethics,RedAgent
+119,safety_ethics,Agents of Chaos
+120,foundations_prompting_hci,A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics
+121,agent_architectures,Context Engineering for AI Agents in Open-Source Software
+122,agent_architectures,Cradle
+123,agent_architectures,Confucius Code Agent An Open-sourced AI Software Engineer at Industrial Scale
+124,agent_architectures,Data Interpreter An LLM Agent For Data Science
+125,agent_architectures,Autodata An agentic data scientist to create high quality synthetic data
+126,multiagent_simulation,ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions
+127,multiagent_simulation,Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques
+128,agent_architectures,Voyager An Open-Ended Embodied Agent with Large Language Models
+129,safety_ethics,The potential existential threat of large language models to online survey research
+130,agent_architectures,Surfer 2 The Next Generation of Cross-Platform Computer Use Agents
+131,agent_architectures,From Generation to Attribution Music AI Agent Architectures for the Post-Streaming Era
+132,foundations_prompting_hci,ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality
+133,science_research_agents,ReviewerToo Should AI Join The Program Committee A Look At The Future of Peer Review
+134,evaluation_benchmarks,G-Eval NLG Evaluation using GPT-4 with Better Human Alignment
+135,evaluation_benchmarks,Humanity's Last Exam
+136,evaluation_benchmarks,Vending-Bench A Benchmark for Long-Term Coherence of Autonomous Agents
+137,evaluation_benchmarks,Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation
+138,evaluation_benchmarks,Self-Preference Bias in LLM-As-A-Judge
+139,evaluation_benchmarks,Agent-as-a-Judge_ Evaluating Agents with Agents
+140,evaluation_benchmarks,Discovering Language Model Behaviors with Model-Written Evaluations
+141,evaluation_benchmarks,τ2-Bench Evaluating Conversational Agents in a Dual-Control Environment
+142,evaluation_benchmarks,SkillsBench Benchmarking How Well Agent Skills Work Across Diverse Tasks
+143,evaluation_benchmarks,AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite
+144,evaluation_benchmarks,Agents' Last Exam
+145,evaluation_benchmarks,Stop Comparing LLM Agents Without Disclosing the Harness
+146,evaluation_benchmarks,Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows
+147,evaluation_benchmarks,EU-Agent-Bench Measuring Illegal Behavior of LLM Agents Under EU Law
+148,evaluation_benchmarks,"Terminal-Bench Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces"
+149,evaluation_benchmarks,Magentic Marketplace An Open-Source Environment for Studying Agentic Markets
+150,agent_architectures,Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications
+151,evaluation_benchmarks,SWE-rebench V2 Language-Agnostic SWE Task Collection at Scale
+152,evaluation_benchmarks,CreativityBench Evaluating Agent Creative Reasoning via Affordance-Based Tool Repurposing
+153,evaluation_benchmarks,RescueBench Can Embodied Agents Save Lives in the Wild
+154,evaluation_benchmarks,"Agents Are Systems, Not Models Rethinking Agentic Evaluation"
+155,evaluation_benchmarks,Task Contamination Language Models May Not Be Few-Shot Anymore
+156,evaluation_benchmarks,WebArena A Realistic Web Environment for Building Autonomous Agents
+157,safety_ethics,Sleeper Agents Training Deceptive LLMs that Persist Through Safety Training
+158,safety_ethics,Prompt Infection LLM-to-LLM Prompt Injection within Multi-Agent Systems
+159,safety_ethics,AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents
+160,safety_ethics,Evaluating LLM Safety Across Child Development Stages A Simulated Agent Approach
+161,safety_ethics,Can Large Language Models Develop Gambling Addiction
+162,safety_ethics,Chain of Thought Monitorability A New and Fragile Opportunity for AI Safety
+163,safety_ethics,Agent2Agent Threats in Safety-Critical LLM Assistants A Human-Centric Taxonomy
+164,safety_ethics,AI Agent Traps
+165,safety_ethics,MELON
+166,safety_ethics,Claudini Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs
+167,safety_ethics,The Emerged Security and Privacy of LLM Agent A Survey with Case Studies
+168,safety_ethics,AI Agents Enable Adaptive Computer Worms
+169,safety_ethics,Ctrl-Z Controlling AI Agents via Resampling
+170,safety_ethics,MemoryGraft Persistent Compromise of LLM Agents via Poisoned Experience Retrieval
+171,safety_ethics,Towards Understanding Sycophancy in Language Models
+172,safety_ethics,Ethical Coordination of LLM Multi-Agent Systems
+173,safety_ethics,AI bots are flooding researchers with requests for money and time
+174,safety_ethics,"Tool Receipts, Not Zero-Knowledge Proofs Practical Hallucination Detection for AI Agents"
+175,multiagent_simulation,WOLF
+176,multiagent_simulation,Emergence of human-like polarization among large language model agents
+177,foundations_prompting_hci,Emergent Abilities of Large Language Models
+178,multiagent_simulation,Molt Dynamics
+179,foundations_prompting_hci,Are Emergent Abilities in Large Language Models just In-Context Learning
+180,multiagent_simulation,Latent Collaboration in Multi-Agent Systems
+181,agent_architectures,"Agentic World Modeling Foundations, Capabilities, Laws, and Beyond"
+182,safety_ethics,The Ethics of Advanced AI Assistants
+183,safety_ethics,We need a new ethics for a world of AI agents

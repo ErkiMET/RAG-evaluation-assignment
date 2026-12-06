@@ -1,0 +1,16 @@
+{
+  "total": 98,
+  "per_type": {
+    "single_hop": 14,
+    "multi_hop": 14,
+    "numeric": 14,
+    "vague": 14,
+    "duplicate_paper": 14,
+    "unanswerable": 14,
+    "adversarial": 14
+  },
+  "per_origin": {
+    "generated": 42,
+    "manual": 56
+  }
+}
