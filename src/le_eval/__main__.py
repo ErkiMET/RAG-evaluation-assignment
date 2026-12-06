@@ -33,8 +33,17 @@ def main(argv=None):
 
     sub.add_parser("report", help="offline: tables, figures and summary.md in results/")
 
+    p = sub.add_parser("run-all", help="run the whole evaluation; finished stages are skipped")
+    p.add_argument("--force", action="store_true", help="redo stages that already have results")
+    p.add_argument("--cold-start", action="store_true", help="also run the cold-start test (~1 hour)")
+
     args = parser.parse_args(argv)
     warnings.filterwarnings("ignore", category=DeprecationWarning)
+
+    if args.command == "run-all":
+        from le_eval.pipeline import run_all
+        run_all(force=args.force, cold_start=args.cold_start)
+        return
 
     if args.command == "build-testset":
         from le_eval.generate import build_testset
