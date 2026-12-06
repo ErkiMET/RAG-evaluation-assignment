@@ -1,6 +1,6 @@
 # LiteratureExplorer RAG evaluation (AI Engineering, Assignment 2)
 
-Black-box evaluation of the LiteratureExplorer RAG endpoint for XYZ Inc., following Lecture 2 (slide 95):
+Black-box evaluation of the LiteratureExplorer RAG endpoint for XYZ Inc.
 
 - **RAG system**: functional probes, latency / cold start / stability / cost, coverage of all 183 papers, duplicate papers, route consistency.
 - **RAG outputs**: the RAG triad scored with Ragas (LLM-as-a-Judge, Lehmus AI): `ContextRelevance`, `Faithfulness`, `AnswerRelevancy`, plus a pass/fail refusal check for unanswerable and adversarial questions.
